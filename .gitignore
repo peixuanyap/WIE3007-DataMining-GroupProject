@@ -1,0 +1,25 @@
+# Secrets - never commit
+.env
+*.key
+*token*
+credentials*.json
+secrets*
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Temporary files from data generation
+data/raw/_text_checkpoint.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Office lock files
+~$*
