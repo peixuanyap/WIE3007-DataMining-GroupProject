@@ -1,0 +1,2 @@
+model,owner,accuracy,precision,recall,f1,roc_auc
+Decision Tree,Yap Pei Xuan,0.65,0.4059,0.6308,0.494,0.6779

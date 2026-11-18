@@ -1,0 +1,73 @@
+|--- debt_to_income <= 0.57
+|   |--- credit_score <= 676.50
+|   |   |--- debt_to_income <= 0.35
+|   |   |   |--- interest_rate <= 9.77
+|   |   |   |   |--- monthly_income <= 9533.45
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- monthly_income >  9533.45
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- interest_rate >  9.77
+|   |   |   |   |--- loan_amount <= 52550.00
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- loan_amount >  52550.00
+|   |   |   |   |   |--- class: 1
+|   |   |--- debt_to_income >  0.35
+|   |   |   |--- loan_tenure_months <= 42.00
+|   |   |   |   |--- num_late_payments <= 1.50
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- num_late_payments >  1.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- loan_tenure_months >  42.00
+|   |   |   |   |--- age <= 51.50
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- age >  51.50
+|   |   |   |   |   |--- class: 1
+|   |--- credit_score >  676.50
+|   |   |--- debt_to_income <= 0.37
+|   |   |   |--- interest_rate <= 5.53
+|   |   |   |   |--- employment_type_Salaried <= 0.50
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- employment_type_Salaried >  0.50
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- interest_rate >  5.53
+|   |   |   |   |--- employment_years <= 6.90
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- employment_years >  6.90
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |--- debt_to_income >  0.37
+|   |   |   |--- debt_to_income <= 0.54
+|   |   |   |   |--- credit_score <= 693.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- credit_score >  693.50
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- debt_to_income >  0.54
+|   |   |   |   |--- class: 0
+|--- debt_to_income >  0.57
+|   |--- interest_rate <= 7.83
+|   |   |--- debt_to_income <= 1.12
+|   |   |   |--- loan_amount <= 39450.00
+|   |   |   |   |--- debt_to_income <= 0.74
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- debt_to_income >  0.74
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- loan_amount >  39450.00
+|   |   |   |   |--- age <= 49.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- age >  49.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- debt_to_income >  1.12
+|   |   |   |--- age <= 46.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- age >  46.50
+|   |   |   |   |--- class: 1
+|   |--- interest_rate >  7.83
+|   |   |--- interest_rate <= 10.64
+|   |   |   |--- age <= 39.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- age >  39.50
+|   |   |   |   |--- interest_rate <= 8.77
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- interest_rate >  8.77
+|   |   |   |   |   |--- class: 1
+|   |   |--- interest_rate >  10.64
+|   |   |   |--- class: 1
