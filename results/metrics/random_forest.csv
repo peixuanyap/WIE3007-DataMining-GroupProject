@@ -1,0 +1,2 @@
+model,owner,accuracy,precision,recall,f1,roc_auc
+Random Forest,MEMBER_2_ChenRuoQian,0.75,0.5397,0.5231,0.5312,0.7322

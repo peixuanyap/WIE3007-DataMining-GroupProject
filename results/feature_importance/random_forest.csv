@@ -1,0 +1,18 @@
+,importance
+debt_to_income,0.3634136318176315
+credit_score,0.15729586656327246
+interest_rate,0.1367601651168424
+monthly_income,0.0875777923523413
+loan_amount,0.054845132021808844
+num_late_payments,0.04864310904081977
+employment_years,0.048018439780046836
+age,0.03921289564252662
+loan_tenure_months,0.01977192030084088
+existing_loans,0.018889259032641683
+employment_type_Salaried,0.006947376553336758
+employment_type_Gig worker,0.006523481428126141
+marital_status_Single,0.0038876537671836704
+marital_status_Married,0.0035281164686507666
+employment_type_Self-employed,0.0019777346412435744
+employment_type_Unemployed,0.001957559398034422
+marital_status_Divorced,0.0007498660746523502
