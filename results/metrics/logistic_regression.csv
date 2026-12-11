@@ -1,0 +1,2 @@
+model,owner,accuracy,precision,recall,f1,roc_auc
+Logistic Regression,Yap Rou Yi,0.6958,0.4524,0.5846,0.5101,0.7218
