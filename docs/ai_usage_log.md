@@ -8,4 +8,5 @@ GenAI / an LLM / an SLM is used, both inside the pipeline and as a helper
 |---|---|---|---|---|---|---|
 | | Yap Pei Xuan | Gemini (API) | Generate `loan_purpose_text` and `officer_notes` for 1,200 records | `notebooks/01_data_simulation.ipynb` | Full prompt in notebook, cell "GenAI prompt" | Spot-checked 30 rows for realism and consistency with profile |
 | | Yap Pei Xuan | Claude | Project structure, shared `utils.py`, data simulation code | `src/utils.py`, notebooks 01, 05 | Repo setup and simulation design | Code reviewed and tested |
-| | | | | | | |
+| | Tey Zi Ying | FinBERT (ProsusAI/finbert) | Sentiment score of officer notes (-1 to +1) | notebooks/02_llm_feature_extraction.ipynb | Local SLM, no prompt; score = P(positive) - P(negative) | Checked score range and that negative notes get low scores |
+| | Tey Zi Ying | Gemini (API) | Classify loan_purpose_text into 7 categories and officer_notes into Low/Medium/High risk | notebooks/02_llm_feature_extraction.ipynb, cell "GenAI prompt" | Credit-analyst prompt, JSON output, temperature 0, 100 rows per request; the default column was never sent | Spot-checked labels by keyword, default rate rises Low 11% to High 53% |
