@@ -53,13 +53,18 @@ _To be completed by Member 3 (notebook 02)._
 
 ## Engineered features: `processed/dataset_final.csv`
 
-_To be completed by Member 2 (notebook 03)._
-
-| Column | Formula | Why it may help |
+| Column | Formula / method | Why it may help |
 |---|---|---|
-| `loan_to_income` | `loan_amount / (monthly_income * 12)` | Size of loan relative to yearly income |
-| `monthly_installment` | amortisation formula using `interest_rate`, `loan_tenure_months` | Actual repayment burden |
-| `income_per_dependant` / others | | |
+| `loan_to_income` | Loan amount / annual income | Relative loan size |
+| `monthly_installment` | Monthly amortisation formula | Monthly repayment burden |
+| `installment_to_income` | Monthly installment / monthly income | Repayment affordability |
+| `employment_stability_ratio` | Employment years / max(age - 18, 1) | Employment stability |
+| `has_late_payments` | 1 if num_late_payments > 0, otherwise 0 | Past payment behaviour |
+| `age_band` | Age grouped into fixed ranges | Age-group patterns |
+| `credit_score_band` | Credit score grouped into fixed ranges | Credit-risk patterns |
+
+`total_interest_cost` was excluded from the final dataset.
+The final dataset contains 1,200 records and 26 columns.
 
 ## Train / test split
 
