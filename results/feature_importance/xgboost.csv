@@ -1,0 +1,14 @@
+,importance
+debt_to_income,0.21443407
+num_late_payments,0.16017786
+credit_score,0.11910439
+interest_rate,0.098562226
+monthly_income,0.07822987
+existing_loans,0.06316268
+loan_tenure_months,0.06297269
+loan_amount,0.047269054
+employment_type_Salaried,0.0431023
+age,0.04161372
+employment_type_Gig worker,0.036474425
+employment_years,0.030244583
+marital_status_Single,0.004652271

@@ -1,0 +1,2 @@
+model,owner,accuracy,precision,recall,f1,roc_auc
+XGBoost,Tey Zi Ying,0.7,0.4598,0.6154,0.5263,0.7291
