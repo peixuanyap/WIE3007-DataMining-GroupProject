@@ -83,7 +83,3 @@ jupyter notebook   # run notebooks from the repo root
 ## Results
 
 _To be filled in Week 12 (comparison table from `results/metrics/`)._
-
-## AI usage disclosure
-
-All GenAI / LLM / SLM usage is logged in [docs/ai_usage_log.md](docs/ai_usage_log.md).
