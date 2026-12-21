@@ -15,7 +15,7 @@ the baseline.
 | Yap Pei Xuan (Leader) | 23005028 | @peixuanyap | `peixuan` | Dataset simulation, integration | Decision Tree (baseline) |
 | MEMBER_2_NAME | | @ | `member2` | Feature engineering | Random Forest |
 | MEMBER_3_NAME | | @ | `member3` | LLM/SLM feature extraction | XGBoost / Gradient Boosting |
-| MEMBER_4_NAME | | @ | `member4` | EDA & preprocessing | Logistic Regression |
+| Yap Rou Yi | 23005004 | @ryyap8 | `member4` | EDA & preprocessing | Logistic Regression |
 | MEMBER_5_NAME | | @ | `member5` | Evaluation & LLM interpretation | Neural Network (MLP) |
 
 ## Repository structure
@@ -83,7 +83,3 @@ jupyter notebook   # run notebooks from the repo root
 ## Results
 
 _To be filled in Week 12 (comparison table from `results/metrics/`)._
-
-## AI usage disclosure
-
-All GenAI / LLM / SLM usage is logged in [docs/ai_usage_log.md](docs/ai_usage_log.md).

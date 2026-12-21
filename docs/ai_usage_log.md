@@ -11,3 +11,8 @@ GenAI / an LLM / an SLM is used, both inside the pipeline and as a helper
 
 | 2026-11-23 | Chen Ruo Qian | OpenAI Codex | Feature-engineering code review | `notebooks/03_feature_engineering.ipynb` | Suggested derived features and checks using correlations and default rates by feature bins | Code checked and tested|
 | 2026-11-23 | Chen Ruo Qian | OpenAI Codex | Random Forest implementation | `notebooks/06_model_random_forest.ipynb` | Guided untuned baseline, 5-fold grid search, metric comparison, plots, and artifact saving | Best parameters, metrics, CSV files, figures, and model artifact checked|
+| | Tey Zi Ying | FinBERT (ProsusAI/finbert) | Sentiment score of officer notes (-1 to +1) | notebooks/02_llm_feature_extraction.ipynb | Local SLM, no prompt; score = P(positive) - P(negative) | Checked score range and that negative notes get low scores |
+| | Tey Zi Ying | Gemini (API) | Classify loan_purpose_text into 7 categories and officer_notes into Low/Medium/High risk | notebooks/02_llm_feature_extraction.ipynb, cell "GenAI prompt" | Credit-analyst prompt, JSON output, temperature 0, 100 rows per request; the default column was never sent | Spot-checked labels by keyword, default rate rises Low 11% to High 53% |
+| | Yap Rou Yi | ChatGPT | EDA explanations and interpretation | `notebooks/04_eda_preprocessing.ipynb` | EDA findings and outlier analysis | Reviewed findings and checked outputs |
+| | Yap Rou Yi | ChatGPT | Logistic Regression guidance and result interpretation | `notebooks/08_model_logistic_regression.ipynb` | Model evaluation and coefficient interpretation | Ran code and checked model results |
+| | | | | | | |

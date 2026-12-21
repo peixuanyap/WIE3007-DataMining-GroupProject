@@ -16,7 +16,7 @@ git shortlog -sne --all --since="YYYY-MM-DD"   # Week 5 start date
 |---|---|---|---|---|---|---|---|
 | Yap Pei Xuan | `peixuan` | | | | 01 Data simulation | Decision Tree | |
 | MEMBER_2_NAME | `member2` | | | | 03 Feature engineering | Random Forest | |
-| MEMBER_3_NAME | `member3` | | | | 02 LLM/SLM features | XGBoost | |
+| Tey Zi Ying | `member3` | | | | 02 LLM/SLM features | XGBoost | |
 | MEMBER_4_NAME | `member4` | | | | 04 EDA & preprocessing | Logistic Regression | |
 | MEMBER_5_NAME | `member5` | | | | 10 Evaluation | MLP | |
 
