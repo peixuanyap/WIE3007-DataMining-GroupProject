@@ -16,7 +16,7 @@ the baseline.
 | Chen Ruo Qian |  | @roxifromnowon | `member2` | Feature engineering | Random Forest |
 | Tey Zi Ying | 23004929 | @ziyingtey | `member3` | LLM/SLM feature extraction | XGBoost / Gradient Boosting |
 | Yap Rou Yi | 23005004 | @ryyap8 | `member4` | EDA & preprocessing | Logistic Regression |
-| Tang Yong Chun | | @tangyongchun | `member5` | Evaluation & LLM interpretation | Neural Network (MLP) |
+| Tang Yong Chun | 24004601 | @tangyongchun | `member5` | Evaluation & LLM interpretation | Neural Network (MLP) |
 
 ## Repository structure
 
