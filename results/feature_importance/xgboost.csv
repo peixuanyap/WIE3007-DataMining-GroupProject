@@ -1,0 +1,22 @@
+,importance
+notes_risk_level_High,0.36899194
+notes_risk_level_Low,0.11505329
+employment_type_Gig worker,0.059560582
+debt_to_income,0.05111882
+notes_sentiment,0.04041092
+interest_rate,0.037477225
+credit_score,0.03572862
+num_late_payments,0.03456381
+existing_loans,0.032768447
+monthly_income,0.029818062
+employment_type_Salaried,0.026799822
+loan_amount,0.026313858
+employment_type_Self-employed,0.024426736
+employment_stability_ratio,0.020599257
+loan_to_income,0.019133545
+age,0.018419104
+purpose_category_Business,0.0150180245
+employment_years,0.01476044
+installment_to_income,0.014271924
+credit_score_band_580_669,0.0104707675
+credit_score_band_670_739,0.0042948043
