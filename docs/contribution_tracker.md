@@ -18,7 +18,7 @@ git shortlog -sne --all --since="YYYY-MM-DD"   # Week 5 start date
 | MEMBER_2_NAME | `member2` | | | | 03 Feature engineering | Random Forest | |
 | Tey Zi Ying | `member3` | | | | 02 LLM/SLM features | XGBoost | |
 | MEMBER_4_NAME | `member4` | | | | 04 EDA & preprocessing | Logistic Regression | |
-| MEMBER_5_NAME | `member5` | | | | 10 Evaluation | MLP | |
+| Tang Yong Chun | `member5` | | | | 10 Evaluation | MLP | |
 
 ## Check-ins
 

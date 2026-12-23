@@ -1,0 +1,2 @@
+model,owner,accuracy,precision,recall,f1,roc_auc
+Neural Network (MLP),Tang Yong Chun,0.7292,0.5,0.4154,0.4538,0.6717
