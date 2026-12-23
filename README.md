@@ -82,4 +82,14 @@ jupyter notebook   # run notebooks from the repo root
 
 ## Results
 
-_To be filled in Week 12 (comparison table from `results/metrics/`)._
+All models use the same stratified 80/20 split (240 test applicants, ~27% default).
+
+| Model | Owner | Accuracy | Precision | Recall | F1 | ROC-AUC |
+|---|---|---|---|---|---|---|
+| Logistic Regression | Yap Rou Yi | 0.708 | 0.471 | **0.631** | **0.540** | **0.731** |
+| Random Forest | Chen Ruo Qian | **0.763** | 0.569 | 0.508 | 0.537 | 0.726 |
+| XGBoost | Tey Zi Ying | 0.717 | 0.481 | 0.585 | 0.528 | 0.730 |
+| Decision Tree (baseline) | Yap Pei Xuan | **0.763** | **0.577** | 0.462 | 0.513 | 0.674 |
+| Neural Network (MLP) | Tang Yong Chun | 0.729 | 0.500 | 0.415 | 0.454 | 0.672 |
+
+Bold = best in each column. Full details: `results/model_comparison_summary.csv` and `notebooks/10_evaluation_interpretation.ipynb`.
