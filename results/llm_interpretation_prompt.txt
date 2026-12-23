@@ -8,12 +8,12 @@ CONTEXT:
 - Decision Tree is the mandatory baseline.
 
 MODEL COMPARISON TABLE (shared test set, threshold = 0.50, sorted by F1):
-               model                owner  accuracy  precision  recall     f1  roc_auc  f1_vs_dt  auc_vs_dt
- Logistic Regression           Yap Rou Yi    0.7083     0.4713  0.6308 0.5395   0.7313    0.0267     0.0577
-       Random Forest MEMBER_2_ChenRuoQian    0.7625     0.5690  0.5077 0.5366   0.7262    0.0238     0.0526
-             XGBoost          Tey Zi Ying    0.7167     0.4810  0.5846 0.5278   0.7298    0.0150     0.0562
-       Decision Tree         Yap Pei Xuan    0.7625     0.5769  0.4615 0.5128   0.6736    0.0000     0.0000
-Neural Network (MLP)       Tang Yong Chun    0.7292     0.5000  0.4154 0.4538   0.6717   -0.0590    -0.0019
+               model          owner  accuracy  precision  recall     f1  roc_auc  f1_vs_dt  auc_vs_dt
+ Logistic Regression     Yap Rou Yi    0.7083     0.4713  0.6308 0.5395   0.7313    0.0267     0.0577
+       Random Forest  Chen Ruo Qian    0.7625     0.5690  0.5077 0.5366   0.7262    0.0238     0.0526
+             XGBoost    Tey Zi Ying    0.7167     0.4810  0.5846 0.5278   0.7298    0.0150     0.0562
+       Decision Tree   Yap Pei Xuan    0.7625     0.5769  0.4615 0.5128   0.6736    0.0000     0.0000
+Neural Network (MLP) Tang Yong Chun    0.7292     0.5000  0.4154 0.4538   0.6717   -0.0590    -0.0019
 
 BEST MODEL ANALYSED WITH SHAP: Logistic Regression
 Top 10 features by mean |SHAP|:
