@@ -46,6 +46,7 @@ Over **half (`50.9%`)** of consensus importance comes from **AI-extracted text f
 
 ---
 
+Zi Ying's XGBoost ablation showed higher ROC-AUC without the LLM features (0.748 vs. 0.730), so feature importance share does not equal added predictive accuracy.
 ## 4. Concrete Actionable Recommendations
 1. **Tiered Underwriting with Human-in-the-Loop Review:** Auto-approve low-risk profiles (e.g., strong credit score, low `debt_to_income`, stable employment), route borderline applications to a credit officer along with SHAP reason codes, and require senior review for high-risk flags (high `debt_to_income`, repeated late payments, unemployed status).
 2. **Policy-Driven Threshold Tuning:** Rather than fixing the cutoff at `0.50`, calibrate the decision threshold to the bank's loss-given-default vs. interest-margin trade-off (refer to `results/figures/threshold_tradeoff_best_model.png`). A lower cutoff increases Recall during economic downturns; a higher cutoff preserves approval volume for low-risk segments.
