@@ -1,6 +1,6 @@
 model,owner,accuracy,precision,recall,f1,roc_auc,f1_vs_dt,auc_vs_dt
 Logistic Regression,Yap Rou Yi,0.7083,0.4713,0.6308,0.5395,0.7313,0.0267,0.0577
-Random Forest,MEMBER_2_ChenRuoQian,0.7625,0.569,0.5077,0.5366,0.7262,0.0238,0.0526
+Random Forest,Chen Ruo Qian,0.7625,0.569,0.5077,0.5366,0.7262,0.0238,0.0526
 XGBoost,Tey Zi Ying,0.7167,0.481,0.5846,0.5278,0.7298,0.015,0.0562
 Decision Tree,Yap Pei Xuan,0.7625,0.5769,0.4615,0.5128,0.6736,0.0,0.0
 Neural Network (MLP),Tang Yong Chun,0.7292,0.5,0.4154,0.4538,0.6717,-0.059,-0.0019
